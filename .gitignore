@@ -60,6 +60,14 @@ compile_commands.json
 # vcpkg
 vcpkg_installed/
 
+# Downloaded third-party headers (scripts/fetch_deps.ps1)
+third_party/
+
+# Editor folders
+.vs/
+.vscode/
+.idea/
+
 # debug information files
 *.dwo
 

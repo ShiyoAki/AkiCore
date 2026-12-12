@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Core Item Demo BP",
+    "description": "Defines coredemo:probe_wand for the BedrockCore phase-1 demo.",
+    "uuid": "7d32b3e1-10f3-47ab-851d-64b4ba6507ca",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 21, 40]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "992bd458-1528-4882-901a-9be309169ed3",
+      "version": [0, 1, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "8adfa0d2-9c5b-46fc-a1ac-74f3de280027",
+      "version": [0, 1, 0]
+    }
+  ]
+}

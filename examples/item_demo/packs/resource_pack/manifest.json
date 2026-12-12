@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Core Item Demo RP",
+    "description": "Texture for coredemo:probe_wand.",
+    "uuid": "8adfa0d2-9c5b-46fc-a1ac-74f3de280027",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 21, 40]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "f7585b9d-c98c-431d-a82c-72a60a12042a",
+      "version": [0, 1, 0]
+    }
+  ]
+}

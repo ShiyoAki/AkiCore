@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "coredemo",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "coredemo_probe_wand": {
+      "textures": "textures/items/probe_wand"
+    }
+  }
+}
