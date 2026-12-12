@@ -69,11 +69,11 @@ cmake --build --preset android-arm64
 
 `build/android-arm64/` 下的产物：
 
-- `libbedrock_core.a`：业务 Mod 链接的静态库（Android 后端）。
+- `libakicore.a`：业务 Mod 链接的静态库（Android 后端）。
 - `mods/CoreItemDemo/`、`mods/CoreItemDemo.zip`：已 strip 的示例 Mod（`libcoreitemdemo.so`、`manifest.json`、`resources/`）。
 - `tests/core_tests`、`tests/core_sigcheck`：在设备上运行的测试程序。
 
-`windows-stub` 预设用 Windows 工具链构建桩后端。Android 构建也会生成 `bedrock_core_stub`，单元测试链接的就是它。
+`windows-stub` 预设用 Windows 工具链构建桩后端。Android 构建也会生成 `akicore_stub`，单元测试链接的就是它。
 
 ## 写一个业务 Mod
 

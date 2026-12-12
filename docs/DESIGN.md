@@ -20,7 +20,7 @@ The layering follows Arke: the entry adapter only translates the host's lifecycl
 
 ## Lifecycle
 
-| Core        | Preloader (ModRegistration) | LeviLamina (NativeMod) |
+| AkiCore     | Preloader (ModRegistration) | LeviLamina (NativeMod) |
 |-------------|-----------------------------|------------------------|
 | `load()`    | `load(void*, ModContext&)`  | `load()`               |
 | `enable()`  | `enable`                    | `enable()`             |

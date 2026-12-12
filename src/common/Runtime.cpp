@@ -63,7 +63,7 @@ bool Runtime::load(HostContext context) {
         mContext = std::move(context);
     }
     loadCoreSettings(mContext);
-    coreLog().info("Core {}.{}.{} ({}) loading {} {}", kVersionMajor, kVersionMinor, kVersionPatch,
+    coreLog().info("AkiCore {}.{}.{} ({}) loading {} {}", kVersionMajor, kVersionMinor, kVersionPatch,
                    backend::platformKey(), mContext.info.name, mContext.info.version);
     initSignatureTable();
     guarded("backend initialize", [] {

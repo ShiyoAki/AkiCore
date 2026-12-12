@@ -2,9 +2,9 @@
 # lifecycle) against the stub backend. On Android it is an arm64 executable to
 # run from /data/local/tmp; elsewhere it runs on the host.
 if(ANDROID)
-    set(core_test_lib bedrock_core_stub)
+    set(core_test_lib akicore_stub)
 else()
-    set(core_test_lib bedrock_core)
+    set(core_test_lib akicore)
 endif()
 
 add_executable(core_tests core_tests.cpp)

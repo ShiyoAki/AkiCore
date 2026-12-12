@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.24)
-project(BedrockCore VERSION 0.1.0 LANGUAGES CXX)
+project(AkiCore VERSION 0.1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -68,22 +68,22 @@ function(core_add_library name platform)
 endfunction()
 
 if(ANDROID)
-    core_add_library(bedrock_core ANDROID
+    core_add_library(akicore ANDROID
         src/platform/android/AndroidBackend.cpp
         src/platform/android/AndroidGame.cpp
         src/platform/android/AndroidVersion.cpp
         src/platform/android/Entry.cpp
     )
-    target_include_directories(bedrock_core SYSTEM PUBLIC "${CORE_THIRD_PARTY}/preloader/include")
-    target_link_libraries(bedrock_core PUBLIC log dl)
+    target_include_directories(akicore SYSTEM PUBLIC "${CORE_THIRD_PARTY}/preloader/include")
+    target_link_libraries(akicore PUBLIC log dl)
 endif()
 
 if(WIN32 OR NOT ANDROID)
-    set(core_windows_name bedrock_core)
+    set(core_windows_name akicore)
 else()
     # On Android the stub backend is still built: core_tests run against it on
     # the device, which also proves the Windows headers compile unchanged.
-    set(core_windows_name bedrock_core_stub)
+    set(core_windows_name akicore_stub)
 endif()
 core_add_library(${core_windows_name} WINDOWS
     src/platform/windows/WindowsBackend.cpp
@@ -101,7 +101,7 @@ endif()
 function(core_add_mod target)
     cmake_parse_arguments(MOD "" "ID;NAME;VERSION;AUTHOR;RESOURCES" "SOURCES;MINECRAFT_VERSIONS" ${ARGN})
     add_library(${target} SHARED ${MOD_SOURCES})
-    target_link_libraries(${target} PRIVATE bedrock_core)
+    target_link_libraries(${target} PRIVATE akicore)
     if(ANDROID)
         target_link_options(${target} PRIVATE
             # Keep the static libc++ private; Core itself is already hidden by

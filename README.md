@@ -69,11 +69,11 @@ cmake --build --preset android-arm64
 
 Outputs in `build/android-arm64/`:
 
-- `libbedrock_core.a`: the static library a mod links (Android backend).
+- `libakicore.a`: the static library a mod links (Android backend).
 - `mods/CoreItemDemo/` and `mods/CoreItemDemo.zip`: the stripped demo mod (`libcoreitemdemo.so`, `manifest.json`, `resources/`).
 - `tests/core_tests` and `tests/core_sigcheck`: test programs to run on the device.
 
-The `windows-stub` preset builds the stub backend with a Windows toolchain. The Android build also produces `bedrock_core_stub`, which the unit tests link.
+The `windows-stub` preset builds the stub backend with a Windows toolchain. The Android build also produces `akicore_stub`, which the unit tests link.
 
 ## Writing a mod
 

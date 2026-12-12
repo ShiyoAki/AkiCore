@@ -2,7 +2,7 @@
   "format_version": 2,
   "header": {
     "name": "Core Item Demo BP",
-    "description": "Defines coredemo:probe_wand for the BedrockCore phase-1 demo.",
+    "description": "Defines coredemo:probe_wand for the AkiCore phase-1 demo.",
     "uuid": "7d32b3e1-10f3-47ab-851d-64b4ba6507ca",
     "version": [0, 1, 0],
     "min_engine_version": [1, 21, 40]
